@@ -36,6 +36,7 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
+````
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 content = """
@@ -97,15 +98,13 @@ httpd = HTTPServer(server_address, MyHandler)
 print("My webserver is running...")
 httpd.serve_forever()
 
-
-## OUTPUT:
 ````
+## OUTPUT:
 <img width="981" height="366" alt="Screenshot 2026-12-04 102552" src="https://github.com/user-attachments/assets/37f05545-0b24-4534-a7c3-a8ccfc2b7374" />
 
 <img width="1023" height="587" alt="Screenshot 2026-12-04 102520" src="https://github.com/user-attachments/assets/b61ded67-97f8-412a-b319-0a504a8263a8" />
 
 
-````
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
